@@ -1,0 +1,11 @@
+# Python 3.9 - 3.12. mediapipe 0.10.21 is the last line that ships the Face Mesh
+# solution (mp.solutions.face_mesh) with its models bundled; 1.x removed it.
+# It pulls in opencv-contrib-python, so do not install opencv-python next to it.
+mediapipe==0.10.21
+numpy>=1.26,<2
+scipy>=1.11
+PyQt6>=6.6
+requests>=2.31
+pygetwindow>=0.0.9; sys_platform == "win32"
+pyobjc-framework-ScreenCaptureKit>=10; sys_platform == "darwin"
+pyobjc-framework-Quartz>=10; sys_platform == "darwin"
