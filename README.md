@@ -312,6 +312,10 @@ and skin tones, and no camera, network or real volume.
 | `actuators/interventions.py` | Cooldown logic, volume ramps | GUI, daemon thread |
 | `ui/` | HUD, dashboard, settings, guide, breathing, diagnostics | GUI |
 
+## Booklet
+
+[Eight-page illustrated booklet (Turkish, PDF)](BIO-HUD-Kitapcik.pdf)
+
 ## License
 
 [MIT](LICENSE)
