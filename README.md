@@ -311,3 +311,7 @@ and skin tones, and no camera, network or real volume.
 | `actuators/focus_sound.py` | Brown noise | GUI |
 | `actuators/interventions.py` | Cooldown logic, volume ramps | GUI, daemon thread |
 | `ui/` | HUD, dashboard, settings, guide, breathing, diagnostics | GUI |
+
+## License
+
+[MIT](LICENSE)
